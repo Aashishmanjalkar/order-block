@@ -1,0 +1,210 @@
+{
+  "evidence_id": "ev_69e3f1ea4107877b2ea4e893349cf0918aa687e145b09c65f39132cdb0503f6b",
+  "evidence_format": 2,
+  "subject": {
+    "identity": {
+      "kind": "unknown",
+      "reason": "derived-from-linked-evidence"
+    },
+    "name": null,
+    "local_path": null
+  },
+  "provider": {
+    "id": "rea-analysis-view",
+    "name": "REA analysis view projection",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis-view",
+  "operation": "inspect_analysis_view",
+  "parameters": {
+    "parent_evidence_id": "ev_0d21fd28d8a2253277dfbc188b385dfd672f62a67ff67c10907735b53baa9db0",
+    "view": {
+      "kind": "summary"
+    }
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "kind": "summary",
+    "view": {
+      "kind": "summary"
+    },
+    "parent_evidence_id": "ev_0d21fd28d8a2253277dfbc188b385dfd672f62a67ff67c10907735b53baa9db0",
+    "parent_digest": "0d21fd28d8a2253277dfbc188b385dfd672f62a67ff67c10907735b53baa9db0",
+    "view_digest": "4907a34122959c37c6f1df39ba81537460112d5593053a3c1800ff287985b442",
+    "artifact": null,
+    "coverage": {
+      "status": "complete-within-view",
+      "examined": 1,
+      "total": 1,
+      "next_offset": null,
+      "exhausted": true
+    },
+    "limitations": [
+      "Event sequence records provider receipt order; simultaneous browser causality is not inferred.",
+      "Network content is retained only when selected; Playwright response-body bytes are API results and are not guaranteed to match wire bytes.",
+      "Request bytes are limited to what Playwright exposes; not_exposed does not establish body absence or multipart file coverage.",
+      "Network content reads settle within 5 seconds each and the observer does not request bodies from unfinished responses.",
+      "Playwright scenario events do not expose request initiator stacks; receipt order does not prove causality.",
+      "Storage values are hashed only after declared-secret redaction.",
+      "Browser host platform and architecture were not observed."
+    ],
+    "unknowns": [
+      "Step states record one controlled replay; they do not establish the application's current state.",
+      "Event step references record receipt attribution; they do not prove an action caused a transaction."
+    ],
+    "parent_operation": "capture_browser_scenario",
+    "summary": {
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "158.0.8127.108"
+      },
+      "scenario": {
+        "start_origin": "https://order-block.com",
+        "action_count": 1,
+        "secret_references": [],
+        "network_content": {
+          "request_body": false,
+          "response_body": false,
+          "header_values": false
+        },
+        "event_families": [],
+        "limits": {
+          "max_events": 10000,
+          "max_event_allocation_bytes": 4194304,
+          "max_total_event_allocation_bytes": 16777216,
+          "max_network_transactions": 1024,
+          "max_network_body_bytes": 65536,
+          "max_network_body_allocation_bytes": 1048576,
+          "max_network_header_allocation_bytes": 1048576,
+          "max_network_metadata_allocation_bytes": 1048576
+        }
+      },
+      "duration_ms": 3889,
+      "completeness": {
+        "status": "complete",
+        "equality_eligible": true,
+        "missing_sections": [],
+        "truncated_sections": []
+      },
+      "steps": [
+        {
+          "step_index": 0,
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed",
+          "error": null,
+          "elapsed_ms": 3471,
+          "before_url": {
+            "url": "about:blank",
+            "origin": null,
+            "query_parameter_names": [],
+            "redacted": false
+          },
+          "after_url": {
+            "url": "https://order-block.com/",
+            "origin": "https://order-block.com",
+            "query_parameter_names": [],
+            "redacted": false
+          },
+          "events": {
+            "sequence_start": 1,
+            "sequence_end": 0
+          },
+          "sections": {
+            "captured": [],
+            "missing": [],
+            "truncated": []
+          },
+          "completeness": "complete"
+        },
+        {
+          "step_index": 1,
+          "step_id": "loaded",
+          "action": "wait_for",
+          "status": "completed",
+          "error": null,
+          "elapsed_ms": 195,
+          "after_url": {
+            "url": "https://order-block.com/",
+            "origin": "https://order-block.com",
+            "query_parameter_names": [],
+            "redacted": false
+          },
+          "events": {
+            "sequence_start": 1,
+            "sequence_end": 0
+          },
+          "sections": {
+            "captured": [
+              "dom",
+              "accessibility"
+            ],
+            "missing": [],
+            "truncated": []
+          },
+          "completeness": "complete"
+        }
+      ],
+      "final_accessibility": {
+        "focus_step_index": 1,
+        "focus": "last-step",
+        "step_index": 1,
+        "accessibility": {
+          "state": "captured",
+          "value": {
+            "sha256": "37171e422d6d8c0e00fe5939594a0d41e3226d356e316b550747958739bb817f",
+            "bytes": 10551,
+            "text": "- document:\n  - link \"Skip to content\":\n    - /url: \"#main\"\n  - banner:\n    - link \"OrderBlock home\":\n      - /url: /\n      - text: OrderBlock\n    - navigation \"Main\":\n      - link \"Features\":\n        - /url: /#features\n      - link \"Pricing\":\n        - /url: /#pricing\n      - link \"Blog\":\n        - /url: /blog\n      - link \"Updates\":\n        - /url: /updates\n      - link \"Testimonials\":\n        - /url: /testimonials\n    - radiogroup \"Colour theme\":\n      - radio \"Light theme\"\n      - radio \"Dark theme\" [checked]\n    - link \"Sign in\":\n      - /url: /login\n  - main:\n    - heading \"See Actual Order Block & Liquidity\" [level=1]:\n      - text: See Actual Order Block\n      - emphasis: \"& Liquidity\"\n    - list:\n      - listitem: Institutional Level Order Block\n      - listitem: Find Liquidity Traps Early\n      - listitem: Confusion Free Trading\n      - listitem: Works on Any Phone/Computer\n    - link \"Sign in\":\n      - /url: /login\n    - link \"See how it works\":\n      - /url: \"#how\"\n    - 'img \"The Order Block terminal on two phones: the market flow of every F&O stock from the 9:15 open, and the six strongest setups with zone, support and resistance on each chart\"':\n      - text: 9:34\n      - img\n      - img\n      - img\n      - text: 9:34\n      - img\n      - img\n      - img\n    - region \"Watch Order-Block in action\":\n      - heading \"Watch Order-Block in action\" [level=2]\n      - button \"Previous videos\"\n      - list:\n        - listitem:\n          - 'link \"Play video: Perfect Entry\"':\n            - /url: /media/homevideo/2026/10/gLRW1SNQbE3lJLW2.mp4\n            - img \"Perfect Entry\"\n        - listitem:\n          - 'link \"Play video: Consistency\"':\n            - /url: /media/homevideo/2026/10/ahNi6sGXHo9-xOkY.mp4\n            - img \"Consistency\"\n        - listitem:\n          - 'link \"Play video: Liquidity Level\"':\n            - /url: /media/homevideo/2026/10/PIGymxFvoQtS7VKT.mp4\n            - img \"Liquidity Level\"\n        - listitem:\n          - 'link \"Play video: Order Block Power\"':\n            - /url: /media/homevideo/2026/10/SSkQO6NqRXL2R2fD.mp4\n            - img \"Order Block Power\"\n        - listitem:\n          - 'link \"Play video: Daily Profit\"':\n            - /url: /media/homevideo/2026/10/P1mFHoTDQ6DxsH5H.mp4\n            - img \"Daily Profit\"\n      - button \"Next videos\"\n    - heading \"Live Order-Block & Liquidity. See it first.\" [level=2]:\n      - text: Live Order-Block & Liquidity.\n      - emphasis: See it first.\n    - article:\n      - 'img \"OrderBlock live board on a phone: the strongest bullish F&O stocks ranked on top, the strongest bearish below\"':\n        - text: 9:34\n        - img\n        - img\n        - img\n        - 'img \"OrderBlock live board on a phone: the strongest bullish F&O stocks ranked on top, the strongest bearish below\"'\n      - text: \"01\"\n      - heading \"Order Block Charts\" [level=3]\n      - paragraph: See where big money started the move.\n      - list:\n        - listitem: Know reversal build-up before others\n        - listitem: See liquidity traps\n        - listitem: Find the best zones to trade\n    - article:\n      - 'img \"Two Order Block charts on a phone: the top bullish and the top bearish setup, each with its order block zone boxed, support, resistance and liquidity levels\"':\n        - text: 9:34\n        - img\n        - img\n        - img\n        - 'img \"Two Order Block charts on a phone: the top bullish and the top bearish setup, each with its order block zone boxed, support, resistance and liquidity levels\"'\n      - text: \"02\"\n      - heading \"Liquidity Board\" [level=3]\n      - paragraph: Power of institutional traders, now with you.\n      - list:\n        - listitem: Find the best trades live\n        - listitem: Liquidity Based Entry-Exit\n        - listitem: Confusion-free trading\n    - article:\n      - 'img \"OrderBlock market picture on a phone held sideways: every F&O stock as a dot at its move, the bullish and bearish counts, the leading and lagging sector\"':\n        - 'img \"OrderBlock market picture on a phone held sideways: every F&O stock as a dot at its move, the bullish and bearish counts, the leading and lagging sector\"'\n      - text: \"03\"\n      - heading \"Market X-Ray\" [level=3]\n      - paragraph: Join 2000+ traders using institutional data to trade smarter.\n      - list:\n        - listitem: Find what to trade in seconds\n        - listitem: Liquidity gives the best entry\n        - listitem: Order Block gives the best timing\n    - heading \"Without OrderBlock\" [level=3]\n    - list:\n      - listitem: Trapped by big money\n      - listitem: Blind to liquidity levels\n      - listitem: Stuck in choppy stocks\n    - heading \"With OrderBlock\" [level=3]\n    - list:\n      - listitem: See where big money sits\n      - listitem: Liquidity levels in plain sight\n      - listitem: Only the strongest stocks\n    - link \"Stop Getting Trapped\":\n      - /url: \"#pricing\"\n    - paragraph: Also included Trading journal Learning videos Community\n    - text: How it works\n    - heading \"Small capital. Big rewards.\" [level=2]:\n      - text: Small capital.\n      - emphasis: Big rewards.\n    - text: 200+\n    - heading \"Every F&O stock\" [level=3]\n    - paragraph: Scanned for Order Block & Liquidity.\n    - 'img \"Market picture: every F&O stock is one dot, placed by how far it has moved today. Bullish stocks stack above the line to the right, Bearish below it to the left, choppy ones in a small grey cluster at the middle, and the strongest on each side are ringed.\"'\n    - text: \"20\"\n    - heading \"Strongest ranked first\" [level=3]\n    - paragraph: Best Order Block & Liquidity. Confusion-free trading.\n    - 'img \"Sample board. Bullish: 1 SBIN +2.84%, 2 AXISBANK +2.31%, 3 TITAN +2.06%. Bearish: 1 INFY −2.47%, 2 WIPRO −1.88%, 3 HCLTECH −1.64%.\"'\n    - text: \"1\"\n    - heading \"One clear zone\" [level=3]\n    - paragraph: Spot institutional zones in seconds.\n    - 'img \"Sample chart: SBIN, #1 Bullish, at 842.35 (+2.84%): after a strong rise, price has pulled back but stays above its green Order Block zone, 836.20 to 838.40. Resistance at 848.60 above; Support at 832.90 below; and an amber Liquidity line at 829.70, just under the day''s low.\"'\n    - paragraph: All of this for\n    - paragraph: ₹22 a day.\n    - paragraph: Less than one bad trade.\n    - link \"See the Strongest\":\n      - /url: \"#pricing\"\n    - paragraph: Yearly plan Any phone or computer\n    - heading \"One plan. Full access.\" [level=2]\n    - paragraph: Get True Power Of OrderBlock & Liquidity\n    - article:\n      - heading \"6 Months + 6 Free\" [level=3]\n      - paragraph: 12 months of full access for the price of 6\n      - text: ₹7,999 / 12 months ₹28,999 Save 72% ₹22/day\n      - link \"Get started\":\n        - /url: /checkout?plan=yearly\n      - list:\n        - listitem: Instant access to OrderBlock\n        - listitem: Instant access to Liquidity\n        - listitem: Instant access to Community\n        - listitem: Learning Videos included\n        - listitem: Trading Journal included\n        - listitem: Works on phone and Desktop\n        - listitem: Start trading effectively\n    - heading \"Traders who open it every morning.\" [level=2]\n    - link \"4.9 average · 60 reviews\":\n      - /url: /testimonials\n    - figure \"RD Rohan Deshmukh Options trader · Pune\":\n      - text: Rated 5 out of 5\n      - blockquote: I used to waste the first 30–40 minutes just jumping between charts. Now I open the Bullish and Bearish boards, shortlist 3 names, and my day starts with clarity.\n      - text: RD Rohan Deshmukh\n      - emphasis: Options trader · Pune\n    - figure \"SK Sneha Kulkarni F&O trader · Mumbai\":\n      - text: Rated 5 out of 5\n      - blockquote: Having sector flow beside the rankings saves me from chasing isolated movers. If the sector is not supporting the move, I usually skip it.\n      - text: SK Sneha Kulkarni\n      - emphasis: F&O trader · Mumbai\n    - figure \"FS Farhan Sheikh Options trader · Hyderabad\":\n      - text: Rated 5 out of 5\n      - blockquote: The Bearish board is honestly one of the strongest features. On weak market days, it helps me spot clean downside names much faster than my old process.\n      - text: FS Farhan Sheikh\n      - emphasis: Options trader · Hyderabad\n    - text: FAQ\n    - heading \"Questions traders ask before joining.\" [level=2]\n    - group: What exactly does OrderBlock show? It’s 9:20 AM. Nifty is moving. Which stocks to trade? Now get day’s top F&O stocks on one screen, updated every minute. Clean liquidity and order-block marking on chart so you get clear ideas faster. Stop scanning 20 charts at 9:20. Open the board and see where the move is.\n    - group: How does the Liquidity help me catch big movers early?\n    - group: When is the board live?\n    - group: Can I use it on my phone?\n    - heading \"Be ready before the first candle closes.\" [level=2]\n    - paragraph: Sign in with Google and the board is waiting for you at 9:15.\n    - link \"Get started\":\n      - /url: \"#pricing\"\n    - link \"I already have an account\":\n      - /url: /login\n  - contentinfo:\n    - link \"OrderBlock home\":\n      - /url: /\n      - text: OrderBlock\n    - paragraph: Power of Liquidity & OrderBlock now for Indian traders.\n    - link \"orderblock.helpdesk@outlook.com\":\n      - /url: mailto:orderblock.helpdesk@outlook.com\n    - text: Options Oracle Gujarat, India\n    - navigation \"Footer\":\n      - heading \"Product\" [level=4]\n      - link \"Features\":\n        - /url: /#features\n      - link \"Pricing\":\n        - /url: /#pricing\n      - link \"Updates\":\n        - /url: /updates\n      - link \"Sign in\":\n        - /url: /login\n      - heading \"Company\" [level=4]\n      - link \"About us\":\n        - /url: /about\n      - link \"Blog\":\n        - /url: /blog\n      - link \"Testimonials\":\n        - /url: /testimonials\n      - link \"Contact\":\n        - /url: mailto:orderblock.helpdesk@outlook.com\n      - heading \"Legal\" [level=4]\n      - link \"Terms & Conditions\":\n        - /url: /terms\n      - link \"Privacy policy\":\n        - /url: /privacy\n      - link \"Refund policy\":\n        - /url: /refund-policy\n      - link \"Disclaimer\":\n        - /url: /disclaimer\n      - link \"Disclosures\":\n        - /url: /disclosures\n    - paragraph:\n      - text: Risk disclosure. OrderBlock is a market analytics tool. Nothing on this website or in the app is investment advice or a recommendation to buy or sell any security. Trading in equity derivatives carries a high risk of loss.\n      - link \"Read the disclaimer\":\n        - /url: /disclaimer\n      - text: .\n    - text: © 2026 OrderBlock by Options Oracle"
+          }
+        }
+      },
+      "events": {
+        "retained": 0,
+        "dropped": 0,
+        "by_kind": [],
+        "omissions": {
+          "by_kind": [],
+          "network_transactions": 0,
+          "network_transaction_range": null
+        }
+      },
+      "network": {
+        "selected": false,
+        "transactions": null,
+        "without_request": 0,
+        "ambiguous_transactions": 0,
+        "failed_transactions": 0,
+        "by_origin": [],
+        "by_resource_type": [],
+        "by_status_class": []
+      },
+      "limitation_count": 7
+    }
+  },
+  "confidence": "derived",
+  "authority": "controlled-replay",
+  "environment": {
+    "id": "Chromium@158.0.8127.108",
+    "platform": "unknown",
+    "architecture": "unknown",
+    "isolation": "process"
+  },
+  "limitations": [
+    "Event sequence records provider receipt order; simultaneous browser causality is not inferred.",
+    "Network content is retained only when selected; Playwright response-body bytes are API results and are not guaranteed to match wire bytes.",
+    "Request bytes are limited to what Playwright exposes; not_exposed does not establish body absence or multipart file coverage.",
+    "Network content reads settle within 5 seconds each and the observer does not request bodies from unfinished responses.",
+    "Playwright scenario events do not expose request initiator stacks; receipt order does not prove causality.",
+    "Storage values are hashed only after declared-secret redaction.",
+    "Browser host platform and architecture were not observed."
+  ],
+  "relationship_coverage": null,
+  "locations": [],
+  "evidence_links": [
+    "ev_0d21fd28d8a2253277dfbc188b385dfd672f62a67ff67c10907735b53baa9db0"
+  ]
+}

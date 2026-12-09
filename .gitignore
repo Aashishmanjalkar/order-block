@@ -1,0 +1,6 @@
+.preview-profile/
+node_modules/
+.npm-cache/
+.env
+.env.*
+!.env.example
